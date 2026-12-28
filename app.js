@@ -89,15 +89,15 @@ const popupCopy = {
     title: "Perguntas frequentes",
     content: `<article><h3>Todas as ferramentas já estão funcionando?</h3><p>Sim. Todas as 9 ferramentas do catálogo estão ativas: Compressor, Conversor e Redimensionador de imagens, PDF para imagem, Unir e dividir PDF, Hospedagem de imagens, Gerador de QR Code, Encurtador de links e Sorteador.</p></article>
       <article><h3>Meus arquivos são enviados para algum servidor?</h3><p>Na maioria das ferramentas (imagens, PDFs, QR Code e Sorteador), tudo é processado localmente no seu navegador. Apenas a <strong>Hospedagem de imagens</strong> (até 500 KB, expiração máxima de 7 dias) e o <strong>Encurtador de links</strong> utilizam armazenamento/rede.</p></article>
-      <article><h3>Posso hospedar o Canivete no meu computador?</h3><p>Sim. Temos um <a href="https://github.com/Kyouz2148/dockercanivetedigital" target="_blank" rel="noreferrer">repositório dedicado para Docker</a> com <code>Dockerfile</code> e <code>docker-compose.yml</code> e banco <strong>SQLite</strong> integrado (sem precisar configurar PostgreSQL), além de suporte opcional a <code>DATABASE_URL</code> com PostgreSQL.</p></article>
-      <article><h3>Como posso apoiar ou contribuir?</h3><p>Você pode apoiar pelo botão do café ou enviar melhorias pelo <a href="https://github.com/Kyouz2148/canivetedigital" target="_blank" rel="noreferrer">GitHub</a>.</p></article>`,
+      <article><h3>Posso hospedar o Canivete no meu computador?</h3><p>Sim. Temos um <a href="https://github.com/Self-hosted2148/dockercanivetedigital" target="_blank" rel="noreferrer">repositório dedicado para Docker</a> com <code>Dockerfile</code> e <code>docker-compose.yml</code> e banco <strong>SQLite</strong> integrado (sem precisar configurar PostgreSQL), além de suporte opcional a <code>DATABASE_URL</code> com PostgreSQL.</p></article>
+      `,
   },
   privacy: {
     title: "Privacidade",
     content: `<p><strong>Processamento local:</strong> Compressor, Conversor, Redimensionador, PDF para imagem, Unir e dividir PDF, Gerador de QR Code e Sorteador processam seus arquivos e dados direto no navegador, sem envio para servidores.</p>
       <p><strong>Hospedagem de imagens:</strong> ao enviar uma imagem (máx. 500 KB), ela é convertida para WebP compacto e armazenada no banco de dados configurado (PostgreSQL ou SQLite no Docker/local) somente pelo prazo escolhido — no máximo 7 dias — sendo removida automaticamente após expirar.</p>
       <p><strong>Encurtador de links:</strong> no modo ultra curto, o endereço informado é encaminhado ao provedor público (<code>is.gd</code>, com fallback para <code>v.gd</code> e <code>tinyurl.com</code>); no modo local (<code>/s/...</code>), salvamos apenas a URL de destino e o total de cliques, sem rastrear visitantes. O histórico exibido fica salvo apenas no seu navegador.</p>
-      <p><strong>Preferências e recursos externos:</strong> o tema claro/escuro é salvo localmente via <code>localStorage</code>. Fontes (Google Fonts) e animações (GSAP / dotLottie) são carregadas de CDNs; o botão de apoio abre o Asaas em outra aba.</p>`,
+      <p><strong>Preferências e recursos externos:</strong> o tema claro/escuro é salvo localmente via <code>localStorage</code>. Fontes (Google Fonts) e animações (GSAP / dotLottie) são carregadas de CDNs.</p>`,
   },
 };
 let activePopupTrigger = null;

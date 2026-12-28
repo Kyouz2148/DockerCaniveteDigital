@@ -264,7 +264,7 @@ const popupTriggers = [...document.querySelectorAll(".footer-popup-trigger")];
 const popupCopy = {
   faq: {
     title: "Perguntas frequentes",
-    content: `<article><h3>Como funcionam os links curtos?</h3><p>No modo <strong>Link ultra curto</strong>, geramos um endereço bem menor (como <code>is.gd/codigo</code>) que funciona em qualquer lugar. No modo <strong>Neste site</strong>, criamos um link <code>/s/codigo</code> com contador de cliques.</p></article><article><h3>Como posso apoiar ou contribuir?</h3><p>Você pode apoiar pelo botão do café ou acompanhar o projeto pelo <a href="https://github.com/Kyouz2148/canivetedigital" target="_blank" rel="noreferrer">GitHub</a>.</p></article>`,
+    content: `<article><h3>Como funcionam os links curtos?</h3><p>No modo <strong>Link ultra curto</strong>, geramos um endereço bem menor (como <code>is.gd/codigo</code>) que funciona em qualquer lugar. No modo <strong>Neste site</strong>, criamos um link <code>/s/codigo</code> com contador de cliques.</p></article>`,
   },
   privacy: {
     title: "Privacidade",

@@ -357,7 +357,7 @@ const popupTriggers = [...document.querySelectorAll(".footer-popup-trigger")];
 const popupCopy = {
   faq: {
     title: "Perguntas frequentes",
-    content: `<article><h3>O QR Code continua funcionando com uma imagem no centro?</h3><p>Sim. Quando você posiciona uma imagem no centro, o nível de correção de erro sobe automaticamente para 30% (nível H) para garantir a leitura.</p></article><article><h3>Posso anexar uma imagem acima ou ao lado?</h3><p>Sim! Além do modo logo central, você pode colocar a imagem acima ou ao lado do QR Code e baixar tudo em um único arquivo.</p></article><article><h3>Como posso apoiar ou contribuir?</h3><p>Você pode apoiar pelo botão do café ou acompanhar o projeto pelo <a href="https://github.com/Kyouz2148/canivetedigital" target="_blank" rel="noreferrer">GitHub</a>.</p></article>`,
+    content: `<article><h3>O QR Code continua funcionando com uma imagem no centro?</h3><p>Sim. Quando você posiciona uma imagem no centro, o nível de correção de erro sobe automaticamente para 30% (nível H) para garantir a leitura.</p></article><article><h3>Posso anexar uma imagem acima ou ao lado?</h3><p>Sim! Além do modo logo central, você pode colocar a imagem acima ou ao lado do QR Code e baixar tudo em um único arquivo.</p></article>`,
   },
   privacy: {
     title: "Privacidade",

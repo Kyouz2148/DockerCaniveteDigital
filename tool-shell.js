@@ -107,8 +107,8 @@
   const topbar = document.createElement("header");
   topbar.className = "hc-topbar";
   topbar.innerHTML = `
-    <a class="hc-topbar-btn" href="https://kyouz.com.br/">
-      <span aria-hidden="true">↖</span> Kyouz
+    <a class="hc-topbar-btn" href="index.html">
+      <span aria-hidden="true">←</span> Início
     </a>
     <a class="hc-brand" href="index.html">Canivete Digital</a>
     <button id="hc-menu-btn" type="button" class="hc-topbar-btn" aria-haspopup="dialog" aria-controls="hc-menu">
@@ -153,9 +153,6 @@
     <div class="hc-menu-grid">${menuHtml}</div>
     <div class="hc-menu-foot">
       <a href="index.html">Início</a>
-      <a href="https://github.com/Kyouz2148/DockerCaniveteDigital" target="_blank" rel="noreferrer">GitHub ↗</a>
-      <a href="https://kyouz.com.br/" target="_blank" rel="noreferrer">Portfólio Kyouz ↗</a>
-      <a href="https://github.com/Kyouz2148/DockerCaniveteDigital.git" target="_blank" rel="noreferrer">Docker ↗</a>
     </div>
   `;
   document.body.appendChild(menu);
@@ -188,17 +185,13 @@
     link.setAttribute("href", "index.html");
   });
 
-  // Use transparent animated coffee cup GIF in tool footers so it pops cleanly on dark button
-  document.querySelectorAll('.coffee-lottie[src="assets/coffee-cup.gif"]').forEach((img) => {
-    img.setAttribute("src", "assets/coffee-cup-transparent.gif");
-  });
-
-  // Add "Desenvolvido por Kyouz" credit line in tool page footer
+  
+  // Add self-hosted footer credit line in tool page footer
   const footer = document.querySelector("footer.footer");
   if (footer && !footer.querySelector(".td-footer-credit")) {
     const credit = document.createElement("p");
     credit.className = "td-footer-credit";
-    credit.innerHTML = 'Desenvolvido por <a href="https://kyouz.com.br/" target="_blank" rel="noopener noreferrer">Kyouz</a>';
+    credit.textContent = "Canivete Digital · Self-hosted";
     footer.appendChild(credit);
   }
 })();

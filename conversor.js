@@ -821,11 +821,11 @@ const popupTriggers = [...document.querySelectorAll(".footer-popup-trigger")];
 const popupCopy = {
   faq: {
     title: "Perguntas frequentes",
-    content: `<article><h3>Quais formatos posso converter?</h3><p>Imagens (PNG, JPG, WebP, SVG, GIF, AVIF, BMP para PNG, JPG, WebP, ICO ou PDF) e documentos/dados (JSON, CSV, Markdown, HTML e TXT).</p></article><article><h3>O que acontece com meus arquivos?</h3><p>Toda a conversão é feita localmente neste navegador. Nenhum arquivo é enviado para um servidor.</p></article><article><h3>Como posso apoiar ou contribuir?</h3><p>Você pode apoiar pelo botão do café ou acompanhar o projeto pelo <a href="https://github.com/Kyouz2148/canivetedigital" target="_blank" rel="noreferrer">GitHub</a>.</p></article>`,
+    content: `<article><h3>Quais formatos posso converter?</h3><p>Imagens (PNG, JPG, WebP, SVG, GIF, AVIF, BMP para PNG, JPG, WebP, ICO ou PDF) e documentos/dados (JSON, CSV, Markdown, HTML e TXT).</p></article><article><h3>O que acontece com meus arquivos?</h3><p>Toda a conversão é feita localmente neste navegador. Nenhum arquivo é enviado para um servidor.</p></article>`,
   },
   privacy: {
     title: "Privacidade",
-    content: `<p>O conversor processa seus arquivos localmente neste navegador. Os arquivos não são enviados para o Canivete.</p><p>A preferência do tema fica salva apenas neste navegador, usando o armazenamento local do site.</p><p>Fontes e animações são carregadas de serviços externos. O botão de apoio abre o Asaas; nenhum pagamento acontece dentro desta página.</p>`,
+    content: `<p>O conversor processa seus arquivos localmente neste navegador. Os arquivos não são enviados para o Canivete.</p><p>A preferência do tema fica salva apenas neste navegador, usando o armazenamento local do site.</p><p>Fontes e animações são carregadas de serviços externos.</p>`,
   },
 };
 let activePopupTrigger = null;

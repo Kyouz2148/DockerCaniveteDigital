@@ -80,8 +80,8 @@ const popoverTitle = document.querySelector("#footer-popover-title");
 const popoverContent = document.querySelector("#footer-popover-content");
 const popupTriggers = [...document.querySelectorAll(".footer-popup-trigger")];
 const popupCopy = {
-  faq: { title: "Perguntas frequentes", content: `<article><h3>Quando esta ferramenta estará disponível?</h3><p>Estamos trabalhando nela. Volte em breve para acompanhar as novidades.</p></article><article><h3>Como posso apoiar ou contribuir?</h3><p>Você pode apoiar pelo botão do café ou acompanhar o projeto pelo <a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a>.</p></article>` },
-  privacy: { title: "Privacidade", content: `<p>Esta página apresenta informações sobre uma ferramenta que ainda está em desenvolvimento e não processa nem recebe arquivos.</p><p>A preferência do tema fica salva apenas neste navegador, usando o armazenamento local do site.</p><p>Fontes e animações são carregadas de serviços externos. O botão de apoio abre o Asaas.</p>` },
+  faq: { title: "Perguntas frequentes", content: `<article><h3>Quando esta ferramenta estará disponível?</h3><p>Estamos trabalhando nela. Volte em breve para acompanhar as novidades.</p></article>` },
+  privacy: { title: "Privacidade", content: `<p>Esta página apresenta informações sobre uma ferramenta que ainda está em desenvolvimento e não processa nem recebe arquivos.</p><p>A preferência do tema fica salva apenas neste navegador, usando o armazenamento local do site.</p><p>Fontes e animações são carregadas de serviços externos.</p>` },
 };
 let activeTrigger = null;
 

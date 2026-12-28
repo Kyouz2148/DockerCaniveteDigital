@@ -273,7 +273,7 @@ const popupTriggers = [...document.querySelectorAll(".footer-popup-trigger")];
 const popupCopy = {
   faq: {
     title: "Perguntas frequentes",
-    content: `<article><h3>Qual o tamanho máximo?</h3><p>São aceitas apenas imagens de até 500 KB, convertidas para WebP compacto antes de serem salvas.</p></article><article><h3>Por quanto tempo a imagem fica disponível?</h3><p>Você pode escolher de 1 hora até no máximo 7 dias. Depois disso, ela é removida automaticamente do banco de dados.</p></article><article><h3>Como posso apoiar ou contribuir?</h3><p>Você pode apoiar pelo botão do café ou acompanhar o projeto pelo <a href="https://github.com/Kyouz2148/canivetedigital" target="_blank" rel="noreferrer">GitHub</a>.</p></article>`,
+    content: `<article><h3>Qual o tamanho máximo?</h3><p>São aceitas apenas imagens de até 500 KB, convertidas para WebP compacto antes de serem salvas.</p></article><article><h3>Por quanto tempo a imagem fica disponível?</h3><p>Você pode escolher de 1 hora até no máximo 7 dias. Depois disso, ela é removida automaticamente do banco de dados.</p></article>`,
   },
   privacy: {
     title: "Privacidade",

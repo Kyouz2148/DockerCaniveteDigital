@@ -25,7 +25,6 @@ O Canivete é um projeto open source criado para deixar as tarefas do dia a dia 
 - Animações GSAP na navegação, nos botões, na identidade visual, na ilustração do canivete e no surgimento das ferramentas durante a rolagem (respeitando `prefers-reduced-motion`).
 - Seção dedicada com instruções de Docker para rodar localmente.
 - Modal de sugestões de ferramentas, FAQ e informações de privacidade em painéis no rodapé.
-- Botão descontraído “Me paga um café?!” para apoiar o projeto via Asaas.
 - Favicon e ícones próprios inspirados em um canivete.
 
 ## Executar com Docker
@@ -121,7 +120,7 @@ Por padrão, a imagem Docker já vem configurada para usar **SQLite** integrado 
 - **Processamento local:** Compressor, Conversor, Redimensionador de imagens, PDF para imagem, Unir e dividir PDF, Gerador de QR Code e Sorteador executam todo o processamento diretamente no navegador, sem enviar arquivos para o servidor.
 - **Hospedagem de imagens:** arquivos enviados (máximo de 500 KB) são convertidos para WebP compacto e armazenados no SQLite do seu container (`/app/.data/canivete.db`) apenas pelo prazo escolhido (no máximo 7 dias), sendo excluídos automaticamente ao expirar.
 - **Encurtador de links:** no modo ultra curto, a URL é encurtada via provedor público (`is.gd`, com fallback `v.gd` / `tinyurl.com`); no modo local (`/s/...`), apenas a URL de destino e o total de cliques são armazenados no seu banco.
-- **Preferências locais:** a escolha de tema claro/escuro e o histórico local ficam salvos apenas no navegador. O botão de apoio abre o Asaas em outra aba.
+- **Preferências locais:** a escolha de tema claro/escuro e o histórico local ficam salvos apenas no navegador.
 
 ## Contribuir
 

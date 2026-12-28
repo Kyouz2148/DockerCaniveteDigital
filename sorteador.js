@@ -457,7 +457,7 @@ const popupTriggers = [...document.querySelectorAll(".footer-popup-trigger")];
 const popupCopy = {
   faq: {
     title: "Perguntas frequentes",
-    content: `<article><h3>O sorteio é realmente aleatório?</h3><p>Sim. Utilizamos <code>crypto.getRandomValues</code> com distribuição uniforme sem viés diretamente no seu navegador.</p></article><article><h3>Como posso apoiar ou contribuir?</h3><p>Você pode apoiar pelo botão do café ou acompanhar o projeto pelo <a href="https://github.com/Kyouz2148/canivetedigital" target="_blank" rel="noreferrer">GitHub</a>.</p></article>`,
+    content: `<article><h3>O sorteio é realmente aleatório?</h3><p>Sim. Utilizamos <code>crypto.getRandomValues</code> com distribuição uniforme sem viés diretamente no seu navegador.</p></article>`,
   },
   privacy: {
     title: "Privacidade",

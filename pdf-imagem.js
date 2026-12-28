@@ -547,7 +547,7 @@ const popupTriggers = [...document.querySelectorAll(".footer-popup-trigger")];
 const popupCopy = {
   faq: {
     title: "Perguntas frequentes",
-    content: `<article><h3>Qual resolução devo escolher para PDF em imagem?</h3><p>A escala <strong>2x (144 DPI)</strong> oferece ótimo equilíbrio para telas e documentos. Use <strong>3x</strong> para impressões ou textos pequenos.</p></article><article><h3>Como posso apoiar ou contribuir?</h3><p>Você pode apoiar pelo botão do café ou acompanhar o projeto pelo <a href="https://github.com/Kyouz2148/canivetedigital" target="_blank" rel="noreferrer">GitHub</a>.</p></article>`,
+    content: `<article><h3>Qual resolução devo escolher para PDF em imagem?</h3><p>A escala <strong>2x (144 DPI)</strong> oferece ótimo equilíbrio para telas e documentos. Use <strong>3x</strong> para impressões ou textos pequenos.</p></article>`,
   },
   privacy: {
     title: "Privacidade",

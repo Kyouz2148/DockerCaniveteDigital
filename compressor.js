@@ -290,11 +290,11 @@ const popupTriggers = [...document.querySelectorAll(".footer-popup-trigger")];
 const popupCopy = {
   faq: {
     title: "Perguntas frequentes",
-    content: `<article><h3>Quais formatos posso comprimir?</h3><p>Você pode comprimir imagens (JPG, PNG, WebP, GIF, AVIF, SVG) e também arquivos ZIP ou múltiplos arquivos juntos diretamente no navegador.</p></article><article><h3>O que acontece com meus arquivos?</h3><p>O compressor processa imagens e arquivos localmente neste navegador. Nenhum arquivo é enviado para servidores externos.</p></article><article><h3>Como posso apoiar ou contribuir?</h3><p>Você pode apoiar pelo botão do café ou acompanhar o projeto pelo <a href="https://github.com/Kyouz2148/canivetedigital" target="_blank" rel="noreferrer">GitHub</a>.</p></article>`,
+    content: `<article><h3>Quais formatos posso comprimir?</h3><p>Você pode comprimir imagens (JPG, PNG, WebP, GIF, AVIF, SVG) e também arquivos ZIP ou múltiplos arquivos juntos diretamente no navegador.</p></article><article><h3>O que acontece com meus arquivos?</h3><p>O compressor processa imagens e arquivos localmente neste navegador. Nenhum arquivo é enviado para servidores externos.</p></article>`,
   },
   privacy: {
     title: "Privacidade",
-    content: `<p>O compressor processa seus arquivos neste navegador. Nenhum arquivo é enviado para servidores do Canivete.</p><p>A preferência do tema fica salva apenas neste navegador, usando o armazenamento local do site.</p><p>Fontes, animações e a biblioteca usada para criar ZIP são carregadas de serviços externos. O botão de apoio abre o Asaas; nenhum pagamento acontece dentro desta página.</p>`,
+    content: `<p>O compressor processa seus arquivos neste navegador. Nenhum arquivo é enviado para servidores do Canivete.</p><p>A preferência do tema fica salva apenas neste navegador, usando o armazenamento local do site.</p><p>Fontes, animações e a biblioteca usada para criar ZIP são carregadas de serviços externos.</p>`,
   },
 };
 let activePopupTrigger = null;

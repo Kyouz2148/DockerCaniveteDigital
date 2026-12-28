@@ -434,7 +434,7 @@ ro.observe(stage);
 const POPOVER_CONTENT = {
   about: {
     title: "Sobre o Canivete Digital",
-    body: `<p>O Canivete Digital reúne ferramentas rápidas e gratuitas para o dia a dia: compressão, conversão e redimensionamento de imagens, manipulação de PDFs, hospedagem temporária de imagens, QR Code, encurtador de links e sorteador.</p><p>Criado por <strong>Kyouz</strong> para funcionar direto no navegador, sem cadastro e sem complicação.</p>`,
+    body: `<p>O Canivete Digital reúne ferramentas rápidas e gratuitas para o dia a dia: compressão, conversão e redimensionamento de imagens, manipulação de PDFs, hospedagem temporária de imagens, QR Code, encurtador de links e sorteador.</p><p>Versão auto-hospedada (self-hosted) para funcionar direto no navegador, sem cadastro e sem complicação.</p>`,
   },
   faq: {
     title: "Perguntas frequentes",

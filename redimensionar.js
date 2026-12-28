@@ -332,11 +332,11 @@ const popupTriggers = [...document.querySelectorAll(".footer-popup-trigger")];
 const popupCopy = {
   faq: {
     title: "Perguntas frequentes",
-    content: `<article><h3>O que acontece com minhas imagens?</h3><p>O redimensionamento acontece localmente neste navegador. Nenhum arquivo é enviado para servidores externos.</p></article><article><h3>Qual modo devo escolher?</h3><p>Use pixels para medidas exatas (como 1080 px) ou porcentagem para reduzir proporcionalmente (como 50%).</p></article><article><h3>Como posso apoiar ou contribuir?</h3><p>Você pode apoiar pelo botão do café ou acompanhar o projeto pelo <a href="https://github.com/Kyouz2148/canivetedigital" target="_blank" rel="noreferrer">GitHub</a>.</p></article>`,
+    content: `<article><h3>O que acontece com minhas imagens?</h3><p>O redimensionamento acontece localmente neste navegador. Nenhum arquivo é enviado para servidores externos.</p></article><article><h3>Qual modo devo escolher?</h3><p>Use pixels para medidas exatas (como 1080 px) ou porcentagem para reduzir proporcionalmente (como 50%).</p></article>`,
   },
   privacy: {
     title: "Privacidade",
-    content: `<p>O redimensionador processa suas imagens localmente neste navegador. Os arquivos não são enviados para o Canivete.</p><p>A preferência do tema fica salva apenas neste navegador, usando o armazenamento local do site.</p><p>Fontes e animações são carregadas de serviços externos. O botão de apoio abre o Asaas; nenhum pagamento acontece dentro desta página.</p>`,
+    content: `<p>O redimensionador processa suas imagens localmente neste navegador. Os arquivos não são enviados para o Canivete.</p><p>A preferência do tema fica salva apenas neste navegador, usando o armazenamento local do site.</p><p>Fontes e animações são carregadas de serviços externos.</p>`,
   },
 };
 let activePopupTrigger = null;
